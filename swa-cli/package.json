@@ -7,7 +7,7 @@
   },
   "overrides": {
     "@azure/msal-node": "7.2.5",
-    "adm-zip": "0.6.1",
+    "adm-zip": "0.7.2",
     "tmp": "0.2.7",
     "selfsigned": "5.5.0",
     "rimraf@^5": "6.1.4"
